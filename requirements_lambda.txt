@@ -1,0 +1,6 @@
+# Lambda-compatible dependencies (no complex binary packages)
+Pillow>=10.0.0
+
+# Note: pillow-heif excluded for Lambda compatibility
+# We'll handle HEIC conversion in a different way or use AWS services
+# For now, Lambda will handle JPEG, PNG formats
